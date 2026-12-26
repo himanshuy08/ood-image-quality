@@ -1,0 +1,148 @@
+experiment,score,corruption,strength,unknown_set,metric,mean,std,run0,run1,run2
+A,MSP,none,0,CIFAR-100,AUROC,87.20,0.68,86.45,87.34,87.80
+A,MSP,none,0,CIFAR-100,FPR at 95% TPR,58.40,4.06,54.00,62.00,59.20
+A,MSP,none,0,SVHN,AUROC,90.68,1.65,89.40,92.55,90.11
+A,MSP,none,0,SVHN,FPR at 95% TPR,54.47,3.16,55.20,51.00,57.20
+B,MSP,none,0,,accuracy,94.20,0.20,94.20,94.00,94.40
+B,MSP,none,0,,flagged,6.00,1.40,7.60,5.00,5.40
+B,MSP,none,0,,flagged if correct,3.26,1.09,4.46,2.34,2.97
+B,MSP,blur,1,,accuracy,93.60,0.00,93.60,93.60,93.60
+B,MSP,blur,1,,flagged,7.27,1.22,8.60,6.20,7.00
+B,MSP,blur,1,,flagged if correct,4.13,1.52,5.77,3.85,2.78
+B,MSP,blur,2,,accuracy,34.00,5.81,33.60,28.40,40.00
+B,MSP,blur,2,,flagged,44.73,6.22,51.20,44.20,38.80
+B,MSP,blur,2,,flagged if correct,32.20,5.80,37.50,33.10,26.00
+B,MSP,blur,3,,accuracy,19.27,2.72,17.60,17.80,22.40
+B,MSP,blur,3,,flagged,55.40,13.86,47.40,71.40,47.40
+B,MSP,blur,3,,flagged if correct,46.63,18.13,34.09,67.42,38.39
+B,MSP,dark,1,,accuracy,93.20,0.72,93.40,92.40,93.80
+B,MSP,dark,1,,flagged,6.93,1.27,8.40,6.20,6.20
+B,MSP,dark,1,,flagged if correct,3.57,1.60,5.14,1.95,3.62
+B,MSP,dark,2,,accuracy,89.40,0.80,90.20,89.40,88.60
+B,MSP,dark,2,,flagged,9.67,0.99,10.80,9.20,9.00
+B,MSP,dark,2,,flagged if correct,5.21,1.02,5.99,5.59,4.06
+B,MSP,dark,3,,accuracy,48.93,3.87,53.40,46.60,46.80
+B,MSP,dark,3,,flagged,22.40,6.44,29.60,17.20,20.40
+B,MSP,dark,3,,flagged if correct,16.06,5.57,22.47,13.30,12.39
+C,MSP,blur,1,CIFAR-100,AUROC,85.14,0.74,84.29,85.50,85.63
+C,MSP,blur,1,CIFAR-100,AUROC change,-2.06,0.19,-2.16,-1.84,-2.17
+C,MSP,blur,1,SVHN,AUROC,88.79,2.10,87.20,91.18,88.00
+C,MSP,blur,1,SVHN,AUROC change,-1.89,0.45,-2.20,-1.37,-2.10
+C,MSP,blur,2,CIFAR-100,AUROC,46.67,4.12,44.62,43.97,51.41
+C,MSP,blur,2,CIFAR-100,AUROC change,-40.53,3.66,-41.83,-43.37,-36.39
+C,MSP,blur,2,SVHN,AUROC,52.20,5.25,46.18,55.83,54.59
+C,MSP,blur,2,SVHN,AUROC change,-38.48,4.14,-43.21,-36.72,-35.52
+C,MSP,blur,3,CIFAR-100,AUROC,38.90,11.42,46.95,25.83,43.91
+C,MSP,blur,3,CIFAR-100,AUROC change,-48.30,11.64,-39.50,-61.50,-43.89
+C,MSP,blur,3,SVHN,AUROC,43.49,7.52,48.69,34.87,46.92
+C,MSP,blur,3,SVHN,AUROC change,-47.19,9.17,-40.71,-57.68,-43.18
+C,MSP,dark,1,CIFAR-100,AUROC,85.77,0.39,85.34,85.86,86.10
+C,MSP,dark,1,CIFAR-100,AUROC change,-1.43,0.30,-1.11,-1.47,-1.70
+C,MSP,dark,1,SVHN,AUROC,89.38,1.87,88.20,91.53,88.41
+C,MSP,dark,1,SVHN,AUROC change,-1.30,0.35,-1.20,-1.02,-1.69
+C,MSP,dark,2,CIFAR-100,AUROC,81.75,0.80,81.45,81.13,82.65
+C,MSP,dark,2,CIFAR-100,AUROC change,-5.45,0.66,-5.00,-6.20,-5.15
+C,MSP,dark,2,SVHN,AUROC,85.89,1.89,84.40,88.02,85.24
+C,MSP,dark,2,SVHN,AUROC change,-4.79,0.24,-4.99,-4.53,-4.86
+C,MSP,dark,3,CIFAR-100,AUROC,66.34,3.58,62.23,68.72,68.08
+C,MSP,dark,3,CIFAR-100,AUROC change,-20.85,2.97,-24.22,-18.61,-19.72
+C,MSP,dark,3,SVHN,AUROC,71.81,7.07,64.83,78.97,71.61
+C,MSP,dark,3,SVHN,AUROC change,-18.88,5.50,-24.56,-13.58,-18.49
+A,Energy,none,0,CIFAR-100,AUROC,86.99,0.66,86.26,87.19,87.54
+A,Energy,none,0,CIFAR-100,FPR at 95% TPR,53.40,5.77,47.20,58.60,54.40
+A,Energy,none,0,SVHN,AUROC,91.48,1.79,91.04,93.45,89.95
+A,Energy,none,0,SVHN,FPR at 95% TPR,41.87,7.90,39.00,35.80,50.80
+B,Energy,none,0,,accuracy,94.20,0.20,94.20,94.00,94.40
+B,Energy,none,0,,flagged,4.73,1.10,6.00,4.20,4.00
+B,Energy,none,0,,flagged if correct,2.69,0.61,3.40,2.34,2.33
+B,Energy,blur,1,,accuracy,93.60,0.00,93.60,93.60,93.60
+B,Energy,blur,1,,flagged,5.13,1.63,7.00,4.00,4.40
+B,Energy,blur,1,,flagged if correct,2.85,1.25,4.27,2.35,1.92
+B,Energy,blur,2,,accuracy,34.00,5.81,33.60,28.40,40.00
+B,Energy,blur,2,,flagged,52.93,11.20,64.00,53.20,41.60
+B,Energy,blur,2,,flagged if correct,36.25,11.56,47.62,36.62,24.50
+B,Energy,blur,3,,accuracy,19.27,2.72,17.60,17.80,22.40
+B,Energy,blur,3,,flagged,66.87,14.25,63.80,82.40,54.40
+B,Energy,blur,3,,flagged if correct,58.00,20.35,51.14,80.90,41.96
+B,Energy,dark,1,,accuracy,93.20,0.72,93.40,92.40,93.80
+B,Energy,dark,1,,flagged,5.40,1.56,7.20,4.60,4.40
+B,Energy,dark,1,,flagged if correct,3.00,0.97,4.07,2.16,2.77
+B,Energy,dark,2,,accuracy,89.40,0.80,90.20,89.40,88.60
+B,Energy,dark,2,,flagged,8.47,2.47,11.20,6.40,7.80
+B,Energy,dark,2,,flagged if correct,4.69,1.70,6.65,3.80,3.61
+B,Energy,dark,3,,accuracy,48.93,3.87,53.40,46.60,46.80
+B,Energy,dark,3,,flagged,26.47,11.65,39.60,17.40,22.40
+B,Energy,dark,3,,flagged if correct,18.16,9.57,29.21,12.45,12.82
+C,Energy,blur,1,CIFAR-100,AUROC,85.78,0.71,84.96,86.19,86.18
+C,Energy,blur,1,CIFAR-100,AUROC change,-1.21,0.19,-1.29,-1.00,-1.35
+C,Energy,blur,1,SVHN,AUROC,90.41,2.11,89.89,92.74,88.61
+C,Energy,blur,1,SVHN,AUROC change,-1.07,0.32,-1.15,-0.71,-1.34
+C,Energy,blur,2,CIFAR-100,AUROC,45.75,6.67,42.57,41.26,53.42
+C,Energy,blur,2,CIFAR-100,AUROC change,-41.25,6.27,-43.69,-45.93,-34.12
+C,Energy,blur,2,SVHN,AUROC,54.09,6.42,46.69,57.44,58.13
+C,Energy,blur,2,SVHN,AUROC change,-37.40,6.38,-44.36,-36.02,-31.82
+C,Energy,blur,3,CIFAR-100,AUROC,35.60,14.45,44.50,18.93,43.38
+C,Energy,blur,3,CIFAR-100,AUROC change,-51.39,14.66,-41.75,-68.26,-44.16
+C,Energy,blur,3,SVHN,AUROC,43.08,9.86,49.19,31.71,48.33
+C,Energy,blur,3,SVHN,AUROC change,-48.40,11.55,-41.85,-61.75,-41.62
+C,Energy,dark,1,CIFAR-100,AUROC,86.43,0.48,85.91,86.54,86.84
+C,Energy,dark,1,CIFAR-100,AUROC change,-0.56,0.19,-0.35,-0.65,-0.69
+C,Energy,dark,1,SVHN,AUROC,91.03,1.90,90.70,93.08,89.32
+C,Energy,dark,1,SVHN,AUROC change,-0.45,0.16,-0.35,-0.37,-0.63
+C,Energy,dark,2,CIFAR-100,AUROC,82.71,0.68,82.02,82.72,83.38
+C,Energy,dark,2,CIFAR-100,AUROC change,-4.29,0.16,-4.24,-4.47,-4.15
+C,Energy,dark,2,SVHN,AUROC,87.86,2.39,86.87,90.59,86.12
+C,Energy,dark,2,SVHN,AUROC change,-3.63,0.68,-4.18,-2.87,-3.83
+C,Energy,dark,3,CIFAR-100,AUROC,65.99,6.07,59.17,70.79,68.02
+C,Energy,dark,3,CIFAR-100,AUROC change,-21.00,5.49,-27.08,-16.40,-19.52
+C,Energy,dark,3,SVHN,AUROC,72.93,9.24,64.15,82.57,72.08
+C,Energy,dark,3,SVHN,AUROC change,-18.55,8.03,-26.90,-10.89,-17.87
+A,KNN,none,0,CIFAR-100,AUROC,89.49,0.24,89.41,89.30,89.77
+A,KNN,none,0,CIFAR-100,FPR at 95% TPR,53.27,1.45,51.60,54.00,54.20
+A,KNN,none,0,SVHN,AUROC,92.63,1.34,91.67,94.16,92.07
+A,KNN,none,0,SVHN,FPR at 95% TPR,50.07,7.68,54.60,41.20,54.40
+B,KNN,none,0,,accuracy,94.20,0.20,94.20,94.00,94.40
+B,KNN,none,0,,flagged,5.40,0.92,6.40,5.20,4.60
+B,KNN,none,0,,flagged if correct,2.55,0.77,3.40,2.34,1.91
+B,KNN,blur,1,,accuracy,93.60,0.00,93.60,93.60,93.60
+B,KNN,blur,1,,flagged,6.93,0.50,7.40,6.40,7.00
+B,KNN,blur,1,,flagged if correct,3.85,0.98,4.91,3.63,2.99
+B,KNN,blur,2,,accuracy,34.00,5.81,33.60,28.40,40.00
+B,KNN,blur,2,,flagged,46.73,8.55,54.20,48.60,37.40
+B,KNN,blur,2,,flagged if correct,32.37,8.66,38.69,35.92,22.50
+B,KNN,blur,3,,accuracy,19.27,2.72,17.60,17.80,22.40
+B,KNN,blur,3,,flagged,57.07,19.57,50.80,79.00,41.40
+B,KNN,blur,3,,flagged if correct,47.48,22.19,36.36,73.03,33.04
+B,KNN,dark,1,,accuracy,93.20,0.72,93.40,92.40,93.80
+B,KNN,dark,1,,flagged,6.07,0.70,6.80,6.00,5.40
+B,KNN,dark,1,,flagged if correct,3.29,0.68,4.07,2.81,2.99
+B,KNN,dark,2,,accuracy,89.40,0.80,90.20,89.40,88.60
+B,KNN,dark,2,,flagged,8.27,1.33,9.80,7.60,7.40
+B,KNN,dark,2,,flagged if correct,4.54,1.31,5.76,4.70,3.16
+B,KNN,dark,3,,accuracy,48.93,3.87,53.40,46.60,46.80
+B,KNN,dark,3,,flagged,22.67,3.32,26.20,22.20,19.60
+B,KNN,dark,3,,flagged if correct,16.56,4.12,20.97,15.88,12.82
+C,KNN,blur,1,CIFAR-100,AUROC,87.49,0.19,87.29,87.54,87.66
+C,KNN,blur,1,CIFAR-100,AUROC change,-2.00,0.20,-2.12,-1.77,-2.11
+C,KNN,blur,1,SVHN,AUROC,91.06,1.91,89.73,93.25,90.20
+C,KNN,blur,1,SVHN,AUROC change,-1.57,0.57,-1.93,-0.91,-1.87
+C,KNN,blur,2,CIFAR-100,AUROC,50.12,4.65,46.69,48.26,55.41
+C,KNN,blur,2,CIFAR-100,AUROC change,-39.37,4.42,-42.72,-41.04,-34.36
+C,KNN,blur,2,SVHN,AUROC,53.80,7.62,45.11,59.33,56.96
+C,KNN,blur,2,SVHN,AUROC change,-38.83,6.69,-46.56,-34.83,-35.11
+C,KNN,blur,3,CIFAR-100,AUROC,42.67,12.17,48.17,28.73,51.11
+C,KNN,blur,3,CIFAR-100,AUROC change,-46.82,11.98,-41.24,-60.58,-38.65
+C,KNN,blur,3,SVHN,AUROC,44.93,8.09,46.57,36.15,52.07
+C,KNN,blur,3,SVHN,AUROC change,-47.70,9.29,-45.10,-58.01,-40.00
+C,KNN,dark,1,CIFAR-100,AUROC,88.20,0.16,88.27,88.01,88.31
+C,KNN,dark,1,CIFAR-100,AUROC change,-1.30,0.16,-1.14,-1.29,-1.46
+C,KNN,dark,1,SVHN,AUROC,91.68,1.65,90.67,93.58,90.79
+C,KNN,dark,1,SVHN,AUROC change,-0.96,0.35,-1.00,-0.59,-1.28
+C,KNN,dark,2,CIFAR-100,AUROC,83.98,0.57,84.23,83.32,84.39
+C,KNN,dark,2,CIFAR-100,AUROC change,-5.51,0.42,-5.18,-5.98,-5.38
+C,KNN,dark,2,SVHN,AUROC,88.15,2.04,86.72,90.49,87.24
+C,KNN,dark,2,SVHN,AUROC change,-4.48,0.70,-4.95,-3.67,-4.82
+C,KNN,dark,3,CIFAR-100,AUROC,67.96,1.35,66.80,67.65,69.44
+C,KNN,dark,3,CIFAR-100,AUROC change,-21.53,1.14,-22.61,-21.66,-20.33
+C,KNN,dark,3,SVHN,AUROC,73.05,5.03,68.31,78.32,72.52
+C,KNN,dark,3,SVHN,AUROC change,-19.58,3.76,-23.36,-15.84,-19.54

@@ -1,0 +1,9 @@
+# Downloaded or generated files: too big for GitHub, and the code recreates them
+data/
+cache/
+checkpoints/
+
+# Python
+__pycache__/
+.venv/
+.vscode/
